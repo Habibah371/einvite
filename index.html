@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Murshid &amp; Faizah | December 10–12, 2026</title>
+<meta name="description" content="You are warmly invited to celebrate the wedding of Murshid and Faizah.">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- AOS -->
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<!-- Custom -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     SCROLL PROGRESS BAR
+============================================================ -->
+<div id="scrollProgress"></div>
+
+<!-- ============================================================
+     AMBIENT LAYERS
+============================================================ -->
+<div id="sparkleLayer"></div>
+<div id="petalLayer"></div>
+
+<!-- ============================================================
+     2. INVITATION OPENING (envelope + wax seal)
+============================================================ -->
+<div id="introScreen">
+  <div class="intro-inner">
+    <div class="envelope" id="envelope">
+      <div class="envelope-back"></div>
+      <div class="envelope-card">
+        <div class="envelope-names">Murshid <span>&amp;</span> Faizah</div>
+        <div class="mono-sub">Together with the families of Akinyemi &amp; Shehu</div>
+      </div>
+      <div class="envelope-flap"></div>
+      <div class="ribbon-wrap" aria-hidden="true">
+        <span class="ribbon-band ribbon-band-v"></span>
+        <span class="ribbon-band ribbon-band-h"></span>
+        <span class="ribbon-loop ribbon-loop-left"></span>
+        <span class="ribbon-loop ribbon-loop-right"></span>
+        <span class="ribbon-knot"></span>
+        <span class="ribbon-tail ribbon-tail-left"></span>
+        <span class="ribbon-tail ribbon-tail-right"></span>
+      </div>
+    </div>
+    <p class="envelope-hint">Tap to open</p>
+  </div>
+</div>
+
+<!-- ============================================================
+     STICKY NAVIGATION
+============================================================ -->
+<nav class="navbar navbar-expand-lg navbar-luxury fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="#hero">M &amp; F</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navCollapse" aria-label="Toggle navigation">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navCollapse">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#story">Our Story</a></li>
+        <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
+        <li class="nav-item"><a class="nav-link" href="#families">Families</a></li>
+        <li class="nav-item"><a class="nav-link" href="#dua-gifts">Dua Gifts</a></li>
+        <li class="nav-item"><a class="nav-link" href="#couple-quiz">Couple Quiz</a></li>
+        <li class="nav-item"><a class="nav-link" href="#guestbook">Guestbook</a></li>
+        <li class="nav-item"><a class="nav-link" href="#location">Location</a></li>
+        <li class="nav-item"><a class="nav-link" href="#rsvp">RSVP</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================================================
+     3. HERO
+============================================================ -->
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <div class="eyebrow" data-aos="fade-down">The Marriage Of</div>
+    <h1 data-aos="zoom-in" data-aos-delay="100">Murshid<span class="amp">&amp;</span>Faizah</h1>
+    <p class="sub" data-aos="fade-up" data-aos-delay="250">TOGETHER WITH THE FAMILIES OF AKINYEMI &amp; SHEHU</p>
+    <p class="datespan" data-aos="fade-up" data-aos-delay="350">10 — 12 December 2026</p>
+
+    <div class="countdown" data-aos="fade-up" data-aos-delay="450">
+      <div class="cd-block"><div class="cd-num" id="cdDays">00</div><div class="cd-label">Days</div></div>
+      <div class="cd-block"><div class="cd-num" id="cdHours">00</div><div class="cd-label">Hours</div></div>
+      <div class="cd-block"><div class="cd-num" id="cdMins">00</div><div class="cd-label">Minutes</div></div>
+      <div class="cd-block"><div class="cd-num" id="cdSecs">00</div><div class="cd-label">Seconds</div></div>
+    </div>
+  </div>
+  <div class="scroll-indicator"><div class="mouse"></div>Scroll</div>
+</section>
+
+<!-- ============================================================
+     4. WELCOME MESSAGE
+============================================================ -->
+<section class="welcome section-pad">
+  <div class="container text-center">
+    <div class="eyebrow" data-aos="fade-up">Welcome</div>
+    <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">A Note From Our Hearts</h2>
+    <p class="msg" id="welcomeTyped"><span class="cursor">&nbsp;</span></p>
+  </div>
+</section>
+
+<!-- ============================================================
+     5. OUR STORY
+============================================================ -->
+<section class="story section-pad" id="story">
+  <div class="container">
+    <div class="text-center">
+      <div class="eyebrow" data-aos="fade-up">Our Journey</div>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Our Story</h2>
+      <p class="section-lede" data-aos="fade-up" data-aos-delay="150">Every love story is beautiful, but ours is our favourite.</p>
+    </div>
+
+    <div class="story-timeline">
+      <div class="story-item" data-aos="fade-right">
+        <span class="dot"></span>
+        <div class="story-card">
+          <span class="story-date">How We Met</span>
+          <h4>A Chance Connection Online</h4>
+          <p>A beautiful journey brought two families together. The couple’s story continues with the love and prayers of those closest to them.</p>
+        </div>
+      </div>
+      <div class="story-item" data-aos="fade-left">
+        <span class="dot"></span>
+        <div class="story-card">
+          <span class="story-date">The Question</span>
+          <h4>The Proposal</h4>
+          <p>A meaningful step towards a future built on faith, kindness and companionship.</p>
+        </div>
+      </div>
+      <div class="story-item" data-aos="fade-right">
+        <span class="dot"></span>
+        <div class="story-card">
+          <span class="story-date">Made It Official</span>
+          <h4>Engagement</h4>
+          <p>With the blessings of family, the journey towards a new chapter began.</p>
+        </div>
+      </div>
+      <div class="story-item" data-aos="fade-left">
+        <span class="dot"></span>
+        <div class="story-card">
+          <span class="story-date">10 – 12 December 2026</span>
+          <h4>Our Wedding</h4>
+          <p>Three days of tradition, celebration, and the beginning of a beautiful new chapter — we would love for you to be there.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     6. EVENT DETAILS
+============================================================ -->
+<section class="events section-pad" id="events">
+  <div class="container">
+    <div class="text-center">
+      <div class="eyebrow" data-aos="fade-up">Three Days, One Union</div>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">The Celebrations</h2>
+      <p class="section-lede" data-aos="fade-up" data-aos-delay="150">Three special occasions. One beautiful beginning.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-up">
+        <div class="event-card"><div class="icon"><i class="fa-solid fa-hand-sparkles"></i></div>
+          <h4>Henna Party</h4><ul>
+            <li><i class="fa-regular fa-calendar"></i> 10 December 2026</li>
+            <li><i class="fa-regular fa-clock"></i> Time to be announced</li>
+            <li><i class="fa-solid fa-location-dot"></i> Kauna Avenue, Kurmin Mashi, Kaduna</li>
+            <li><i class="fa-solid fa-shirt"></i> Dress code: As you wish</li>
+          </ul><a class="event-map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Kauna+Avenue%2C+Kurmin+Mashi%2C+Kaduna">View directions ↗</a>
+          <div class="event-actions"><button type="button" class="event-btn" data-cal-title="Henna Party — Murshid &amp; Faizah" data-cal-date="2026-12-10" data-cal-loc="Kauna Avenue, Kurmin Mashi, Kaduna"><i class="fa-regular fa-calendar-plus"></i> Add to calendar</button><button type="button" class="event-btn" data-copy="Kauna Avenue, Kurmin Mashi, Kaduna"><i class="fa-regular fa-copy"></i> Copy address</button></div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="event-card"><div class="icon"><i class="fa-solid fa-sparkles"></i></div>
+          <h4>Soirée</h4><ul>
+            <li><i class="fa-regular fa-calendar"></i> 11 December 2026</li>
+            <li><i class="fa-regular fa-clock"></i> Time to be announced</li>
+            <li><i class="fa-solid fa-lock"></i> Private venue · contact organiser</li>
+            <li><i class="fa-solid fa-shirt"></i> Dress code: Strictly violet purple</li>
+          </ul><a class="event-map-link" id="soireeVenueLink" target="_blank" rel="noopener" href="https://wa.me/2348126955371?text=Assalamu%20alaikum%21%20I%20would%20like%20to%20request%20the%20Soir%C3%A9e%20venue%20details%20for%20Murshid%20%26%20Faizah%27s%20wedding%20%2811%20December%202026%29.%0APlease%20verify%20me%20as%20an%20invited%20guest.%0A%0AFull%20name%3A%0APhone%20number%3A%0AInvited%20by%3A">Request venue details on WhatsApp ↗</a>
+          <div class="event-actions"><button type="button" class="event-btn" data-cal-title="Soirée — Murshid &amp; Faizah" data-cal-date="2026-12-11"><i class="fa-regular fa-calendar-plus"></i> Add to calendar</button></div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="event-card"><div class="icon"><i class="fa-solid fa-book-quran"></i></div>
+          <h4>Nikkah &amp; Traditional Wedding</h4><ul>
+            <li><i class="fa-regular fa-calendar"></i> 12 December 2026</li>
+            <li><i class="fa-regular fa-clock"></i> Time to be announced</li>
+            <li><i class="fa-solid fa-location-dot"></i> 12 Dendo Road, off Sambo Road, GRA, Nasarawa, Kaduna</li>
+            <li><i class="fa-solid fa-shirt"></i> Dress code: Aso ebi</li>
+          </ul><a class="event-map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=12+Dendo+Road%2C+off+Sambo+Road%2C+GRA%2C+Nasarawa%2C+Kaduna">View directions ↗</a>
+          <div class="event-actions"><button type="button" class="event-btn" data-cal-title="Nikkah &amp; Traditional Wedding — Murshid &amp; Faizah" data-cal-date="2026-12-12" data-cal-loc="12 Dendo Road, off Sambo Road, GRA, Nasarawa, Kaduna"><i class="fa-regular fa-calendar-plus"></i> Add to calendar</button><button type="button" class="event-btn" data-copy="12 Dendo Road, off Sambo Road, GRA, Nasarawa, Kaduna"><i class="fa-regular fa-copy"></i> Copy address</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     8. MEET THE FAMILIES
+============================================================ -->
+<section class="families section-pad" id="families">
+  <div class="container">
+    <div class="text-center">
+      <div class="eyebrow" data-aos="fade-up">With Love &amp; Blessings</div>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Meet The Families</h2>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-5" data-aos="fade-right">
+        <div class="family-card">
+          <div class="avatar">S</div>
+          <span class="role">The Bride's Family</span>
+          <h4>The Shehu Family</h4>
+          <p>With joy and gratitude, the Shehu family celebrates Faizah as she begins this new chapter.</p>
+        </div>
+      </div>
+      <div class="col-md-5" data-aos="fade-left">
+        <div class="family-card">
+          <div class="avatar">A</div>
+          <span class="role">The Groom's Family</span>
+          <h4>The Akinyemi Family</h4>
+          <p>With love and happiness, the Akinyemi family celebrates Murshid and this beautiful union.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     11. LOCATION
+============================================================ -->
+<section class="location section-pad" id="location">
+  <div class="container">
+    <div class="text-center">
+      <div class="eyebrow" data-aos="fade-up">Getting There</div>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Location</h2>
+      <p class="section-lede" data-aos="fade-up" data-aos-delay="150">
+        Henna Party: Kauna Avenue, Kurmin Mashi, Kaduna. Nikkah &amp; Traditional Wedding: 12 Dendo Road, off Sambo Road, GRA, Nasarawa, Kaduna. The Soirée venue is private and will be shared by the organiser with invited guests.
+      </p>
+    </div>
+    <div class="map-frame" data-aos="fade-up" data-aos-delay="200">
+      <iframe src="https://www.google.com/maps?q=12+Dendo+Road,+off+Sambo+Road,+GRA,+Nasarawa,+Kaduna,+Nigeria&output=embed" loading="lazy" allowfullscreen title="Wedding venue directions, Kaduna"></iframe>
+    </div>
+    <div class="text-center">
+      <a class="directions-btn" href="https://www.google.com/maps/search/?api=1&query=12+Dendo+Road%2C+off+Sambo+Road%2C+GRA%2C+Nasarawa%2C+Kaduna" target="_blank" rel="noopener" data-aos="fade-up" data-aos-delay="250">
+        <i class="fa-solid fa-diamond-turn-right"></i> Get Directions to Nikkah &amp; Traditional Wedding
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     12. RSVP
+============================================================ -->
+<section class="rsvp section-pad" id="rsvp">
+  <div class="container">
+    <div class="text-center">
+      <div class="eyebrow" data-aos="fade-up">Kindly Respond</div>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">RSVP</h2>
+      <p class="section-lede" data-aos="fade-up" data-aos-delay="150">Kindly let the family know whether you will be joining the celebrations.</p>
+      <p class="section-lede" style="margin-top:-2rem;" data-aos="fade-up" data-aos-delay="180">
+        For enquiries, call/WhatsApp <a href="tel:08126955371" class="text-champagne" style="text-decoration:underline;">0812 695 5371</a>
+      </p>
+    </div>
+
+    <form class="rsvp-form needs-validation" id="rsvpForm" novalidate data-aos="fade-up" data-aos-delay="200">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <label for="rsvpName" class="form-label">Full Name</label>
+          <input type="text" class="form-control" id="rsvpName" required>
+          <div class="invalid-feedback">Please enter your name.</div>
+        </div>
+        <div class="col-md-6">
+          <label for="rsvpPhone" class="form-label">Phone Number</label>
+          <input type="tel" class="form-control" id="rsvpPhone" required>
+          <div class="invalid-feedback">Please enter a phone number.</div>
+        </div>
+        <div class="col-md-6">
+          <label for="rsvpGuests" class="form-label">Number of Guests</label>
+          <input type="number" class="form-control" id="rsvpGuests" min="1" max="10" value="1" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label d-block">Your response</label>
+          <p class="rsvp-choice-note">After filling in your details, choose one response below. WhatsApp will open with your RSVP ready to send.</p>
+        </div>
+        <div class="col-12">
+          <label class="form-label d-block">Which Celebrations Will You Attend?</label>
+          <div class="d-flex flex-wrap gap-3">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" name="rsvpEvent" value="Henna Party" id="evHenna">
+              <label class="form-check-label" for="evHenna">Henna Party — Dec 10</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" name="rsvpEvent" value="Nikkah" id="evNikkah">
+              <label class="form-check-label" for="evNikkah">Nikkah — Dec 12</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" name="rsvpEvent" value="Traditional Wedding" id="evTrad">
+              <label class="form-check-label" for="evTrad">Traditional Wedding — Dec 12</label>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 rsvp-actions">
+          <button type="button" class="rsvp-submit" id="acceptRsvpBtn">Joyfully Accepts · Send on WhatsApp ↗</button>
+          <button type="button" class="rsvp-decline" id="declineRsvpBtn">Regretfully Declines · Send on WhatsApp ↗</button>
+          <p class="rsvp-choice-note">WhatsApp will ask you to press Send to confirm your response.</p>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- RSVP Success Modal -->
+<div class="modal fade" id="rsvpSuccessModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content text-center p-4">
+      <div class="modal-body">
+        <div class="rsvp-success-icon"><i class="fa-solid fa-check"></i></div>
+        <h4 class="font-head">Thank You!</h4>
+        <p class="text-muted mb-0">Your RSVP has been received. We can't wait to celebrate with you.</p>
+      </div>
+      <button type="button" class="btn btn-dark rounded-pill mt-3 mx-auto" style="max-width:160px;" data-bs-dismiss="modal">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     SECRET BLESSINGS & INTERACTIVE GUEST EXPERIENCES
+============================================================ -->
+<section class="dua-gifts section-pad" id="dua-gifts">
+  <div class="container text-center">
+    <div class="eyebrow" data-aos="fade-up">A little blessing for you</div>
+    <h2 class="section-title" data-aos="fade-up">Secret Gifts of <em>Dua</em></h2>
+    <p class="section-lede" data-aos="fade-up">A few hidden blessings are tucked away here. Tap a gift to unwrap a dua.</p>
+    <div class="row g-3 justify-content-center gift-grid">
+      <div class="col-6 col-lg-3"><button class="dua-gift" data-dua="May Allah fill your days with peace, your heart with gratitude, and your home with barakah. Ameen." aria-label="Open secret dua gift one"><span class="gift-icon">✧</span><b>Gift of Peace</b><small>Tap to unwrap</small></button></div>
+      <div class="col-6 col-lg-3"><button class="dua-gift" data-dua="May Allah grant you goodness in this life and the next, protect you from hardship, and guide every step you take. Ameen." aria-label="Open secret dua gift two"><span class="gift-icon">❋</span><b>Gift of Guidance</b><small>Tap to unwrap</small></button></div>
+      <div class="col-6 col-lg-3"><button class="dua-gift" data-dua="May Allah bless your family with love, mercy, good health and moments that become beautiful memories. Ameen." aria-label="Open secret dua gift three"><span class="gift-icon">✿</span><b>Gift of Family</b><small>Tap to unwrap</small></button></div>
+      <div class="col-6 col-lg-3"><button class="dua-gift" data-dua="May Allah answer the duas you keep in your heart, ease what feels difficult, and grant you what is best. Ameen." aria-label="Open secret dua gift four"><span class="gift-icon">✧</span><b>Gift of Hope</b><small>Tap to unwrap</small></button></div>
+    </div>
+    <div class="dua-reveal" id="duaReveal" aria-live="polite" hidden><div class="dua-reveal-mark">M <span>&amp;</span> F</div><p id="duaText"></p><button type="button" id="shareDua" class="small-outline">Share this dua as a card ↗</button></div>
+  </div>
+</section>
+
+<section class="scratch-section section-pad" id="scratch">
+  <div class="container text-center">
+    <div class="eyebrow" data-aos="fade-up">One more little surprise</div>
+    <h2 class="section-title" data-aos="fade-up">A Blessing Just <em>For You</em></h2>
+    <p class="section-lede">Tap the gold seal to reveal your hidden message.</p>
+    <button class="scratch-card" id="scratchCard" type="button" aria-label="Reveal your surprise blessing"><span class="scratch-seal">M&amp;F</span><span class="scratch-prompt">TAP TO REVEAL</span><span class="scratch-message" id="scratchMessage">May your home always be filled with sakinah, mawaddah and rahmah. Ameen.</span></button>
+  </div>
+</section>
+
+<section class="couple-quiz section-pad" id="couple-quiz">
+  <div class="container">
+    <div class="text-center">
+      <div class="eyebrow" data-aos="fade-up">A Little Trip Down Memory Lane</div>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Their Love Journey</h2>
+      <p class="section-lede" data-aos="fade-up" data-aos-delay="150">How closely have you been following Murshid &amp; Faizah's story? Take the journey quiz.</p>
+    </div>
+    <form id="coupleQuizForm" class="couple-quiz-form" data-aos="fade-up">
+      <div class="quiz-question"><p>01. Where did their story begin?</p><label><input type="radio" name="q1" value="a" required> Through a chance connection online</label><label><input type="radio" name="q1" value="b"> At the wedding venue</label><label><input type="radio" name="q1" value="c"> During the Henna Party</label></div>
+      <div class="quiz-question"><p>02. What was the next big step in their journey after the first connection?</p><label><input type="radio" name="q2" value="a" required> The wedding celebration</label><label><input type="radio" name="q2" value="b"> The proposal</label><label><input type="radio" name="q2" value="c"> Their first anniversary</label></div>
+      <div class="quiz-question"><p>03. What made their engagement official?</p><label><input type="radio" name="q3" value="a" required> A trip abroad</label><label><input type="radio" name="q3" value="b"> A surprise party</label><label><input type="radio" name="q3" value="c"> The blessings of family</label></div>
+      <div class="quiz-question"><p>04. Across how many days will the wedding celebrations take place?</p><label><input type="radio" name="q4" value="a" required> One day</label><label><input type="radio" name="q4" value="b"> Two days</label><label><input type="radio" name="q4" value="c"> Three days</label></div>
+      <div class="quiz-question"><p>05. Which celebration brings the journey to its wedding-day moment on 12 December?</p><label><input type="radio" name="q5" value="a" required> Henna Party</label><label><input type="radio" name="q5" value="b"> Nikkah &amp; Traditional Wedding</label><label><input type="radio" name="q5" value="c"> Soirée</label></div>
+      <button type="submit" class="rsvp-submit">See how well you know their journey ✧</button>
+    </form>
+    <div class="quiz-result" id="quizResult" aria-live="polite" hidden></div>
+  </div>
+</section>
+
+<section class="guestbook-section section-pad" id="guestbook">
+  <div class="container text-center">
+    <div class="eyebrow">Leave a little love</div>
+    <h2 class="section-title">The <em>Guestbook</em></h2>
+    <p class="section-lede">Leave Murshid &amp; Faizah a message or a dua. It will appear on this page for everyone to read.</p>
+    <form class="guestbook-form" id="guestbookForm">
+      <label for="guestbookName">Your name</label><input id="guestbookName" required maxlength="60" placeholder="Your name" autocomplete="name">
+      <label for="guestbookMessage">Your message or dua</label><textarea id="guestbookMessage" required maxlength="400" rows="4" placeholder="Write your heartfelt message here..."></textarea>
+      <input type="text" id="guestbookWebsite" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="rsvp-submit" type="submit" id="guestbookSubmit">Post your wishes ✧</button>
+      <p class="guestbook-status" id="guestbookStatus" role="status" aria-live="polite"></p>
+    </form>
+    <div class="wall-head"><span id="wallCount">Be the first to leave a message</span></div>
+    <div class="wall" id="guestWall" aria-live="polite"></div>
+    <button type="button" class="small-outline wall-more" id="wallMore" hidden>Show more messages</button>
+  </div>
+</section>
+
+<!-- Hidden monogram hunt markers: discover all three to unlock a final blessing. -->
+<button class="monogram-hunt hunt-one" type="button" aria-label="Discover hidden monogram 1">M<span>&amp;</span>F</button>
+<button class="monogram-hunt hunt-two" type="button" aria-label="Discover hidden monogram 2">M<span>&amp;</span>F</button>
+<button class="monogram-hunt hunt-three" type="button" aria-label="Discover hidden monogram 3">M<span>&amp;</span>F</button>
+<div class="hunt-toast" id="huntToast" role="status" aria-live="polite"></div>
+<div class="hunt-complete" id="huntComplete" hidden><div class="hunt-complete-card"><button id="closeHunt" aria-label="Close">×</button><div class="footer-monogram">M<span>&amp;</span>F</div><h3>You found all the blessings!</h3><p>May Allah grant you the same happiness, love and barakah you have wished for Murshid and Faizah. Ameen.</p></div></div>
+
+<!-- ============================================================
+     13. QUOTE SECTION
+============================================================ -->
+<section class="quote-section">
+  <div class="quote-mark">&ldquo;</div>
+  <blockquote data-aos="fade-up">
+    And of His signs is that He created for you mates from among yourselves, that you may find tranquility in them; and He placed between you affection and mercy.
+  </blockquote>
+</section>
+
+<!-- ============================================================
+     14. FOOTER
+============================================================ -->
+<footer class="site-footer">
+  <div class="foot-names">Murshid &amp; Faizah</div>
+  <div>10 – 12 December 2026 &nbsp;·&nbsp; Kaduna State &nbsp;·&nbsp; With love and gratitude</div>
+  <div class="socials">
+    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  </div>
+  <button class="admin-toggle" id="adminToggle">View RSVPs</button>
+  <div class="admin-panel" id="adminPanel">
+    <h4 style="font-family:'Poppins'; letter-spacing:0.1em; text-transform:uppercase; font-size:0.7rem; color:#E4CFA0;">Responses</h4>
+    <div id="adminList">Loading…</div>
+  </div>
+</footer>
+
+<!-- ============================================================
+     FLOATING CONTROLS
+============================================================ -->
+<button id="musicToggle" aria-label="Toggle background nasheed">
+  <i class="fa-solid fa-music"></i>
+</button>
+<audio id="bgMusic" loop>
+ 
+  <source src="music/Edd_Sheeran_-_Perfect_(mp3.pm).mp3" type="audio/mpeg">
+</audio>
+
+<button id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- ============================================================
+     SCRIPTS
+============================================================ -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script src="js/script.js"></script>
+<script type="module" src="js/guestbook.js"></script>
+
+</body>
+</html>
