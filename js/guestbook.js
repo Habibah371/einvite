@@ -36,6 +36,7 @@ function render() {
   countEl.textContent = items.length
     ? `${items.length} ${items.length === 1 ? 'message' : 'messages'} of love so far`
     : 'Be the first to leave a message';
+  if (demo) countEl.textContent += ' — TEST MODE: saved on this device only';
   moreBtn.hidden = items.length <= shown;
 }
 moreBtn.addEventListener('click', () => { shown += PAGE; render(); });
@@ -51,12 +52,14 @@ async function start() {
     const app = await import(`https://www.gstatic.com/firebasejs/${V}/firebase-app.js`);
     fs = await import(`https://www.gstatic.com/firebasejs/${V}/firebase-firestore.js`);
     db = fs.getFirestore(app.initializeApp(firebaseConfig));
-    const q = fs.query(fs.collection(db, 'guestbook'), fs.where('approved', '==', true), fs.orderBy('createdAt', 'desc'), fs.limit(100));
+    // Equality filter only (no orderBy) so Firestore needs no custom index; we sort in the browser.
+    const q = fs.query(fs.collection(db, 'guestbook'), fs.where('approved', '==', true));
     fs.onSnapshot(q, snap => {
-      items = snap.docs.map(d => { const v = d.data(); return { name: v.name, message: v.message, time: v.createdAt ? v.createdAt.toMillis() : Date.now() }; });
+      items = snap.docs.map(d => { const v = d.data(); return { name: String(v.name || ''), message: String(v.message || ''), time: v.createdAt ? v.createdAt.toMillis() : Date.now() }; })
+        .sort((a, b) => b.time - a.time);
       render();
-    }, err => { console.error(err); countEl.textContent = 'Messages could not be loaded right now.'; });
-  } catch (e) { console.error(e); countEl.textContent = 'Messages could not be loaded right now.'; }
+    }, err => { console.error('Guestbook load failed:', err); countEl.textContent = 'Messages could not be loaded right now (' + (err.code || 'error') + ').'; });
+  } catch (e) { console.error(e); countEl.textContent = 'Messages could not be loaded right now (' + (e.code || 'setup') + ').'; }
 }
 
 form.addEventListener('submit', async e => {
@@ -82,7 +85,7 @@ form.addEventListener('submit', async e => {
       ? 'Thank you! Your message has been added to the wall. Jazakumullahu khayran.'
       : 'Thank you! Your message will appear once the family has approved it. Jazakumullahu khayran.';
   } catch (err) {
-    console.error(err); statusEl.textContent = 'Sorry, your message could not be sent. Please try again.';
+    console.error('Guestbook save failed:', err); statusEl.textContent = 'Sorry, your message could not be sent (' + (err.code || 'error') + '). Please try again.';
   }
   submitBtn.disabled = false;
 });
